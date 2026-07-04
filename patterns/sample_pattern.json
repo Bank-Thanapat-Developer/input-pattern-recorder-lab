@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "duration": 3.0,
+  "events": [
+    {
+      "time": 0.5,
+      "key": "SPACE",
+      "type": "down"
+    },
+    {
+      "time": 0.62,
+      "key": "SPACE",
+      "type": "up"
+    },
+    {
+      "time": 1.2,
+      "key": "DOWN",
+      "type": "down"
+    },
+    {
+      "time": 1.8,
+      "key": "DOWN",
+      "type": "up"
+    },
+    {
+      "time": 2.4,
+      "key": "SPACE",
+      "type": "down"
+    },
+    {
+      "time": 2.55,
+      "key": "SPACE",
+      "type": "up"
+    }
+  ]
+}
